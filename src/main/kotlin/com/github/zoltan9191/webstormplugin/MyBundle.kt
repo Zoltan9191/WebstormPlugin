@@ -1,4 +1,4 @@
-package org.jetbrains.plugins.template
+package com.github.zoltan9191.webstormplugin
 
 import com.intellij.DynamicBundle
 import org.jetbrains.annotations.NonNls
